@@ -1,5 +1,7 @@
 # Dota 2 Open Hyper AI - Linux Compatibility Patcher
 
+**Normalizes the filesystem and patches Lua import paths to fix Dota 2 Open Hyper AI (OHA) bot compatibility on Linux.**
+
 This repository provides scripts to make the **Open Hyper AI (OHA)** Dota 2 bot system compatible with Linux-based operating systems.
 
 ## The Issue: Case-Sensitivity
